@@ -1,0 +1,51 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#2563EB,#60A5FA);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-card{
+    width:420px;
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.logo-icon{
+    font-size:40px;
+    color:#2563EB;
+}
+
+.login-card h2{
+    margin-top:15px;
+    font-weight:700;
+    color:#1E293B;
+    font-size: 25px;
+}
+
+.login-card p{
+    color:#64748B;
+    font-size: 16px;
+}
+
+.form-control{
+    height:48px;
+    border-radius:10px;
+}
+
+.btn-primary{
+    padding:12px;
+    border-radius:10px;
+    font-weight:600;
+}
